@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-30",
+  "generated_at": "2026-11-09",
   "description": "Archive manifest for externally-hosted videos and podcast appearances referenced in index.md and _posts/, downloaded for long-term preservation.",
   "videos": [
     {
@@ -162,6 +162,22 @@
       "source_url": "https://www.youtube.com/watch?v=Wkzg8sNkm8Y",
       "file": "archive/videos/Wkzg8sNkm8Y.mp4",
       "status": "archived"
+    },
+    {
+      "slug": "brightonruby-com-2022-breaking-up-with-the-bundle-joel-hawksley-f1ebf5d6",
+      "title": "Brighton Ruby",
+      "source_url": "https://brightonruby.com/2022/breaking-up-with-the-bundle-joel-hawksley",
+      "file": null,
+      "status": "needs-manual-check",
+      "notes": "WARNING: [generic] Falling back on generic information extractor\nERROR: [html5] breaking-up-with-the-bundle-joel-hawksley-1: Requested format is not available. Use --list-formats for a list of available formats"
+    },
+    {
+      "slug": "7e0Us5b6Lps",
+      "title": "2026",
+      "source_url": "https://www.youtube.com/watch?v=7e0Us5b6Lps",
+      "file": null,
+      "status": "needs-manual-check",
+      "notes": "WARNING: [youtube] No title found in player responses; falling back to title from initial data. Other metadata may also be missing\nERROR: [youtube] 7e0Us5b6Lps: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies"
     }
   ],
   "podcasts": [
@@ -261,6 +277,14 @@
       "file": "archive/podcasts/devchat-ruby-rogues-461.mp3",
       "status": "archived",
       "notes": "Recovered from the show's Spreaker RSS feed by episode number and title (published June 9, 2020). The downloaded audio's title tag also identifies RR 461 and Joel Hawksley. Preserved the source download verbatim: it contains a malformed MP3 packet, but decoding continues through the end (50:16). The RSS enclosure, direct host URL, and official API download returned identical bytes."
+    },
+    {
+      "slug": "armchairexpertpod-com-pods-erin-meyer-c893c34b",
+      "title": "https://armchairexpertpod.com/pods/erin-meyer",
+      "source_url": "https://armchairexpertpod.com/pods/erin-meyer",
+      "file": null,
+      "status": "needs-manual-check",
+      "notes": "WARNING: [generic] Falling back on generic information extractor\nERROR: Unsupported URL: https://armchairexpertpod.com/pods/erin-meyer"
     }
   ]
 }

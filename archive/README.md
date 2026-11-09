@@ -68,3 +68,13 @@ See `manifest.json` for the full machine-readable status of every item.
 For the general process to repeat this archiving exercise in the future
 (e.g. after writing new posts with new talk/podcast links), see
 `../ARCHIVING.md` at the repo root.
+
+<!-- automated-media-gaps:start -->
+### Automated follow-up
+
+See each manifest entry's `notes` for download errors and manual follow-up details.
+
+- <https://brightonruby.com/2022/breaking-up-with-the-bundle-joel-hawksley>: `needs-manual-check`.
+- <https://www.youtube.com/watch?v=7e0Us5b6Lps>: `needs-manual-check`.
+- <https://armchairexpertpod.com/pods/erin-meyer>: `needs-manual-check`.
+<!-- automated-media-gaps:end -->
