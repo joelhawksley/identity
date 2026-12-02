@@ -5,3 +5,16 @@ PreCommit:
     required_executable: 'ruby'
     command: ['ruby', 'scripts/check_image_metadata.rb']
     include: '**/*.{jpg,jpeg,png,gif,webp,tiff,tif,bmp}'
+PrePush:
+  GitLfs:
+    enabled: true
+    command: ['git-lfs', 'pre-push']
+PostCheckout:
+  GitLfs:
+    enabled: true
+PostCommit:
+  GitLfs:
+    enabled: true
+PostMerge:
+  GitLfs:
+    enabled: true
