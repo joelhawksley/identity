@@ -12,9 +12,12 @@ PrePush:
 PostCheckout:
   GitLfs:
     enabled: true
+    command: ['git-lfs', 'post-checkout']
 PostCommit:
   GitLfs:
     enabled: true
+    command: ['git-lfs', 'post-commit']
 PostMerge:
   GitLfs:
     enabled: true
+    command: ['git-lfs', 'post-merge']
