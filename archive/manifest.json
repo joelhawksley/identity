@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-30",
+  "generated_at": "2026-12-07",
   "description": "Archive manifest for externally-hosted videos and podcast appearances referenced in index.md and _posts/, downloaded for long-term preservation.",
   "videos": [
     {
@@ -249,6 +249,14 @@
       "episode": "233: Joel Hawksley, Staff Engineer at GitHub",
       "source_url": "https://www.codewithjason.com/podcast/15763617-233-joel-hawksley-staff-engineer-at-github",
       "file": "archive/podcasts/codewithjason-233.mp3",
+      "status": "archived"
+    },
+    {
+      "slug": "codewithjason-338",
+      "show": "Code with Jason",
+      "episode": "338: Code Review, Testing, and Staying Sharp in the AI Era with Joel Hawksley",
+      "source_url": "https://www.codewithjason.com/podcast/20064104-338-code-review-testing-and-staying-sharp-in-the-ai-era-with-joel-hawksley/",
+      "file": "archive/podcasts/codewithjason-338.mp3",
       "status": "archived"
     },
     {
