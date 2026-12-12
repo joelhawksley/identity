@@ -4,7 +4,7 @@ title: Reflections on Addiction by Design
 description: "Reflections on the book that convinced me to stop using my smartphone."
 ---
 
-As part of trying to solve my smartphone addiction, I read [_Addiction by Design_ by Natasha Dow Schüll](https://press.princeton.edu/taxonomy/term/17732). Schüll spent over a decade studying how slot-machine design fosters gambling addiction, which parallel my experience with my phone. Reading about others' struggles was painful, and the book ultimately convinced me to stop using my smartphone altogether. 
+As part of trying to solve my smartphone addiction, I read [_Addiction by Design_ by Natasha Dow Schüll](https://press.princeton.edu/taxonomy/term/17732). Schüll spent over a decade studying how slot-machine design fosters gambling addiction, in many ways similar to smartphones. Reading about others' struggles was painful, and the book ultimately convinced me to stop using my smartphone altogether. 
 
 ## A machine-first life
 
